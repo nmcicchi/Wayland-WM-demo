@@ -1,0 +1,41 @@
+[layout]
+mode = "scrolling"
+gap = 8
+extent_presets = [0.333, 0.5, 0.667]
+
+[layout.dwindle]
+preserve_split = true
+new_toward_cursor = false
+
+[keybinds]
+"Alt+Return" = "spawn alacritty"
+"Alt+Shift+c" = "window-close"
+
+# Focus
+"Alt+h" = "window-focus-left"
+"Alt+l" = "window-focus-right"
+
+# Move columns, windows within a column, or floats
+"Alt+Shift+h" = "column-move-left"
+"Alt+Shift+l" = "column-move-right"
+"Alt+Shift+j" = "window-move-down"
+"Alt+Shift+k" = "window-move-up"
+"Alt+Ctrl+h" = "window-move-left"
+"Alt+Ctrl+l" = "window-move-right"
+
+# Stack into / split out of columns
+"Alt+comma" = "window-consume-or-expel-left"
+"Alt+period" = "window-consume-or-expel-right"
+
+# States & layout switching for your demo
+"Alt+v" = "window-toggle-floating"
+"Alt+f" = "window-set-primary-extent 1.0"
+"Alt+1" = "workspace-set-layout scrolling"
+"Alt+2" = "workspace-set-layout dwindle"
+"Alt+3" = "workspace-set-layout stacking"
+"Alt+MouseMiddle" = "layout-scroll-drag"
+
+[input]
+client_window_drag = true
+window_drag_toggle = "floating"     # while dragging, tap the other mouse button to flip tiled <-> floating
+mod_right_double_click = "maximize"

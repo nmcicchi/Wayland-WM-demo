@@ -1,0 +1,11 @@
+[Windows]
+BorderlessMaximizedWindows=false
+ElectricBorderMaximize=true
+ElectricBorderTiling=true
+Placement=MinimalOverlapping
+
+[Compositing]
+AnimationSpeed=3
+
+[Wayland]
+InputMethod[$e]=
